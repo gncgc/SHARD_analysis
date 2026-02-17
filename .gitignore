@@ -1,0 +1,20 @@
+# Python Artifacts
+__pycache__/
+*.py[cod]
+
+# Data Inputs (Excel)
+*.xlsx
+*.xls
+
+# ImageJ Intermediate Outputs
+*.csv
+CROP_*.tif
+MASK_*.tif
+*.zip
+
+# Generated Figures
+FIGURES_FINAL_V2/
+
+# OS System Files
+.DS_Store
+Thumbs.db
